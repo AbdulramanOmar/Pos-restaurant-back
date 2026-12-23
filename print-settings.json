@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "printerName": "Xprinter XP-80T",
+  "autoPrint": true,
+  "paperWidth": 80,
+  "printCustomerReceipt": true,
+  "printKitchenTicket": true,
+  "restaurantName": "مطعم",
+  "restaurantPhone": "09123456789",
+  "restaurantAddress": "تقاطع التهامي مع شارع الشنقطي",
+  "footerMessage": "شكراً لزيارتكم ❤️"
+}
